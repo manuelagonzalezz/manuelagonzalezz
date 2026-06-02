@@ -1,29 +1,29 @@
 # 👩🏻‍💻 Manuela Gonzalez Gomes
 
-**`Desenvolvedora FullStack`**
+**`FullStack Developer`**
 
-Me chamo Manuela Gonzalez Gomes e estou iniciando minha jornada no desenvolvimento FullStack. Apaixonada por tecnologia e em constante aprendizado, construindo projetos e evoluindo dia a dia.
+My name is Manuela Gonzalez Gomes and I'm starting my journey in FullStack development. Passionate about technology and always learning — building projects and growing a little more every day.
 
 <p align="left">
     <a href="https://github.com/manuelagonzalezz?tab=repositories&sort=stargazers">
         <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/manuelagonzalezz?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            alt="Total stars" 
+            title="Total GitHub stars" 
+            src="https://custom-icon-badges.demolab.com/github/stars/manuelagonzalezz?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=stars"
         />
     </a>
     <a href="https://github.com/manuelagonzalezz?tab=followers">
         <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/manuelagonzalezz?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            alt="Followers" 
+            title="Follow me on GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/manuelagonzalezz?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white"
         />
     </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Languages & Technologies
 
 <img 
     align="left" 
@@ -87,7 +87,7 @@ Me chamo Manuela Gonzalez Gomes e estou iniciando minha jornada no desenvolvimen
 
 ---
 
-### 📊 Estatísticas
+### 📊 Stats
 
 <p>
   <img 
@@ -95,13 +95,13 @@ Me chamo Manuela Gonzalez Gomes e estou iniciando minha jornada no desenvolvimen
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=manuelagonzalezz&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=manuelagonzalezz&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en" 
   />
   <img 
     align="left" 
     alt="GitHub Stats" 
     height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelagonzalezz&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelagonzalezz&theme=tokyonight&layout=compact&custom_title=Technologies&langs_count=9" 
   />
 </p>
 
@@ -109,8 +109,8 @@ Me chamo Manuela Gonzalez Gomes e estou iniciando minha jornada no desenvolvimen
 
 ---
 
-### 🚀 Atualmente
+### 🚀 Currently
 
-- 🌱 Aprendendo desenvolvimento FullStack do zero
-- 💻 Construindo projetos para portfólio
-- 🎯 Buscando minha primeira oportunidade na área de tecnologia
+- 🌱 Learning FullStack development from scratch
+- 💻 Building projects for my portfolio
+- 🎯 Looking for my first opportunity in tech
