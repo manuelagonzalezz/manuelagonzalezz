@@ -1,8 +1,8 @@
 # 👩🏻‍💻 Manuela Gonzalez Gomes
 
-**`FullStack Developer`**
+**`FullStack Developer | Cybersecurity Enthusiast`**
 
-My name is Manuela Gonzalez Gomes and I'm starting my journey in FullStack development. Passionate about technology and always learning — building projects and growing a little more every day.
+My name is Manuela Gonzalez Gomes and I'm building my path in FullStack development, with a growing interest in cybersecurity, especially reverse engineering and web security. I enjoy learning by doing and solving problems as a team.
 
 <p align="left">
     <a href="https://github.com/manuelagonzalezz?tab=repositories&sort=stargazers">
@@ -85,32 +85,12 @@ My name is Manuela Gonzalez Gomes and I'm starting my journey in FullStack devel
 <br/>
 <br/>
 
----
-
-### 📊 Stats
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=manuelagonzalezz&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en" 
-  />
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manuelagonzalezz&theme=tokyonight&layout=compact&custom_title=Technologies&langs_count=9" 
-  />
-</p>
-
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ---
 
 ### 🚀 Currently
 
-- 🌱 Learning FullStack development from scratch
-- 💻 Building projects for my portfolio
-- 🎯 Looking for my first opportunity in tech
+- Learning FullStack development from scratch
+- Getting started in CTFs, focusing on reverse engineering
+- Building projects for my portfolio
+- Looking for my first opportunity in tech
